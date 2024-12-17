@@ -7,7 +7,7 @@
     - [[POST /register|matcher-register]]
     - [[DELETE /unregister|matcher-unregister]]
 - [[Storage Endpoints|storage-endpoints]]
-- [[Services Endpoints|services]]
+- [[Services Endpoints|Services]]
   - [[Generic SAAS|saas-generic-docs]]
   - [[S3|s3-docs]]
   - [[Kubernetes (KAAS)|kaas-docs]]
