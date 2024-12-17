@@ -1,6 +1,6 @@
 # Elemento Meson Endpoints Documentation
 
 ## Table of Contents
-- [Meson Endpoints (Compute)]()
+- [[Meson Endpoints (Compute)|meson-endpoints]]
 - [Storage Endpoints]()
 - [Services Endpoints]()
