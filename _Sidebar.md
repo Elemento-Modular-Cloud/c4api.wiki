@@ -1,5 +1,5 @@
 # Elemento Meson Docs
-- [[Index|elemento-meson-endpoints-documentation]]
+- [[Index|home]]
 - [[Matcher (compute) Endpoints|matcher-endpoints]]
     - [[GET /status|matcher-status]]
     - [[GET /running|matcher-running]]
