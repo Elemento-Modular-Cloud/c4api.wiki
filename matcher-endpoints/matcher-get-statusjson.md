@@ -1,4 +1,6 @@
-# **GET** `/api/v1.0/statusjson`
+# <span style="border-radius: 0.25rem; background-color: #F28E00; color: #fff; padding: 0.25rem 0.5rem;">GET</span> `/api/v1.0/statusjson`
+
+
 Returns details in plain json format about the Meson.
 
 ## Request
