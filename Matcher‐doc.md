@@ -31,7 +31,8 @@ Shows all the client's running servers.
 | client_uid | The client uid           | string |
 
 #### RESPONSE:
-```json{
+```json
+    {
         "vms":[
             {
              "uniqueID": "ffffffffffffffffffffffffffffffff",
