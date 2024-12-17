@@ -2,5 +2,5 @@
 
 ## Table of Contents
 - [[Meson Endpoints (Compute)|matcher-endpoints]]
-- [Storage Endpoints]()
-- [Services Endpoints]()
+- [[Storage Endpoints|storage-endpoints]]
+- [[Services|services]]
