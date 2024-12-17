@@ -1,0 +1,10 @@
+# Elemento Meson Docs
+- [[Index|elemento-meson-endpoints-documentation]]
+- [[Matcher (compute) Endpoints|matcher-endpoints]]
+    - [[GET /status|matcher-status]]
+    - [[GET /running|matcher-running]]
+    - [[GET /canallocate|matcher-canallocate]]
+    - [[POST /register|matcher-register]]
+    - [[DELETE /unregister|matcher-unregister]]
+- [[Storage Endpoints|storage-endpoints]]
+- [[Services Endpoints|services-endpoints]]
