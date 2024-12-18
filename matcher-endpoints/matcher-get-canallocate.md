@@ -9,7 +9,7 @@ Check if a register config is valid to be allocated on the cloud provider.
 | content-type   | application-json    |
 
 ### Body
-Same as the register body, that can be found [here](Elemento-Modular-Cloud/elemento-monorepo-meson/wiki/matcher-post-register.md).
+Same as the register body, that can be found [here](matcher-post-register.md).
 
 
 ## Response
