@@ -1,39 +1,36 @@
 # *DELETE* `/api/v1.0/unregister`
-Brief description.
+Deletes the virtual machine from the cloud provider by a given id.
+It stops the billing.
 
 ## Request
-Brief description. Put nothing more than a `*No request content*`
 
 ### Headers
-| Header         | Value                                               |
-|----------------|-----------------------------------------------------|
-| header-example | example-value1; example-value2; ...; example-valuen |
-| example-header | write a description                                 |
+| Header         | Value            |
+|----------------|------------------|
+| content-type   | application/json |
 
 ### Body
-If present put example structure, otherwise `*no body*`
 ```json
 {
-  "teapot": true,
-  "status": 418,
-  "error": "Ain't gonna brew no coffee"
+  "client_uid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+  "vm_id": "ffffffff-ffff-ffff-ffff-ffffffffffff"
 }
 ```
 ### Body Attributes
-#### `teapot`
-**Type**: `boolean`
+#### `client_uid`
+**Type**: `string`
 <br>
 **Description**:<br>
-A brief description of the attribute.
+The unique identifier of the client, used for security reasons.
 <br>
-**Examples**:
-- `true`
-- `false`
-...
+#### `vm_id`
+**Type**: `string`
+<br>
+**Description**:<br>
+The unique identifier of the virtual machine to be deleted.
 
 
 ## Response
-Brief description.
 
 ### Headers
 | Header       | Value            |
@@ -43,19 +40,19 @@ Brief description.
 ### Body
 ```json
 {
-  "teapot": true,
-  "status": 418,
-  "error": "Ain't gonna brew no coffee"
+  "unregistered": true,
+  "uniqueID": "ffffffff-ffff-ffff-ffff-ffffffffffff"
 }
 ```
 ### Body Attributes
-#### `teapot`
+#### `unregistered`
 **Type**: `boolean`
 <br>
 **Description**:<br>
-A brief description of the attribute.
+If the virtual machine was successfully deleted.
 <br>
-**Examples**:
-- `true`
-- `false`
-...
+#### `uniqueID`
+**Type**: `string`
+<br>
+**Description**:<br>
+The unique identifier of the virtual machine that was deleted.
