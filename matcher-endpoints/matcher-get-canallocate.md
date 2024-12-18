@@ -1,39 +1,18 @@
 # *GET* `/api/v1.0/canallocate`
-Brief description.
+Check if a register config is valid to be allocated on the cloud provider.
 
 ## Request
-Brief description. Put nothing more than a `*No request content*`
 
 ### Headers
-| Header         | Value                                               |
-|----------------|-----------------------------------------------------|
-| header-example | example-value1; example-value2; ...; example-valuen |
-| example-header | write a description                                 |
+| Header         | Value               |
+|----------------|---------------------|
+| content-type   | application-json    |
 
 ### Body
-If present put example structure, otherwise `*no body*`
-```json
-{
-  "teapot": true,
-  "status": 418,
-  "error": "Ain't gonna brew no coffee"
-}
-```
-### Body Attributes
-#### `teapot`
-**Type**: `boolean`
-<br>
-**Description**:<br>
-A brief description of the attribute.
-<br>
-**Examples**:
-- `true`
-- `false`
-...
+Same as the register body, that can be found [here](/matcher-endpoints/matcher-post-register.md).
 
 
 ## Response
-Brief description.
 
 ### Headers
 | Header       | Value            |
@@ -43,19 +22,39 @@ Brief description.
 ### Body
 ```json
 {
-  "teapot": true,
-  "status": 418,
-  "error": "Ain't gonna brew no coffee"
+  "canallocate": true,
+  "price": {
+    "unit": "EUR",
+    "hourly": 0.1,
+    "monthly": 10.0
+  }
 }
 ```
 ### Body Attributes
-#### `teapot`
+#### `canallocate`
 **Type**: `boolean`
 <br>
 **Description**:<br>
-A brief description of the attribute.
+If the configuration can be allocated on the cloud provider.
 <br>
-**Examples**:
-- `true`
-- `false`
-...
+### `price`
+**Type**: `object`
+<br>
+**Description**:<br>
+The price of the configuration.
+#### `unit`
+**Type**: `string`
+<br>
+**Description**:<br>
+The currency unit.
+#### `hourly`
+**Type**: `number`
+<br>
+**Description**:<br>
+The hourly price of the configuration.
+#### `monthly`
+**Type**: `number`
+<br>
+**Description**:<br>
+The monthly price of the configuration.
+
