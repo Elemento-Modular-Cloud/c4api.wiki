@@ -124,9 +124,9 @@ The unique identifier of the VM.
 **Type**: `object`
 <br>
 **Description**:<br>
-The authentication details of the VM. [View object definition](#authentication-object)
+The authentication details of the VM. [View object definition](#Authentication-Object)
 
-### `Authentication Object` 
+### `Authentication Object`
 **Type**: `object description of authentication`
 <br>
 **Description**:<br>
@@ -154,7 +154,7 @@ The SSH key to access the VM.
 **Type**: `object`
 <br>
 **Description**:<br>
-The JSON request used to create the VM. [View object definition](#req_json-object)
+The JSON request used to create the VM. [View object definition](#Req-JSON-Object)
 
 ### `Req JSON Object`
 **Type**: `object description of a VM request`
