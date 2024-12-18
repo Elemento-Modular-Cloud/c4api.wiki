@@ -1,4 +1,4 @@
-# <span style="border-radius: 0.25rem; background-color: #BA1631; color: #fff; padding: 0.25rem 0.5rem;">DELETE</span> `/api/v1.0/unregister`
+# *DELETE* `/api/v1.0/unregister`
 Brief description.
 
 ## Request

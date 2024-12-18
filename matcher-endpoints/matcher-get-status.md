@@ -1,4 +1,4 @@
-# <span style="border-radius: 0.25rem; background-color: #F28E00; color: #fff; padding: 0.25rem 0.5rem;">GET</span> `/api/v1.0/status`
+# *GET* `/api/v1.0/status`
 Returns details in plain text format about the Meson.
 
 ## Request

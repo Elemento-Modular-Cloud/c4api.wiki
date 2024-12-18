@@ -1,4 +1,4 @@
-# <span style="border-radius: 0.25rem; background-color: #00953B; color: #fff; padding: 0.25rem 0.5rem;">POST</span> `/api/v1.0/register`
+# *POST* `/api/v1.0/register`
 Brief description.
 
 ## Request
