@@ -161,191 +161,95 @@ The JSON request used to create the VM. [View object definition](#Req-JSON-Objec
 <br>
 **Description**:<br>
 The JSON request used to create the VM.
-
-#### `slots`
-**Type**: `integer`
-<br>
-**Description**:<br>
-The number of CPU cores.
-
-#### `overprovision`
-**Type**: `boolean`
-<br>
-**Description**:<br>
-The number of threads per core.
-
-#### `allowSMT`
-**Type**: `boolean`
-<br>
-**Description**:<br>
-If SMT is enabled.
-
-#### `arch`
-**Type**: `array of strings`
-<br>
-**Description**:<br>
-The architectures of the CPU.
-
-#### `flags`
-**Type**: `array of strings`
-<br>
-**Description**:<br>
-The instruction sets of the CPU.
-
-#### `ramsize`
-**Type**: `integer`
-<br>
-**Description**:<br>
-The RAM size in MB.
-
-#### `reqECC`
-**Type**: `boolean`
-<br>
-**Description**:<br>
-If ECC is required.
-
-#### `volumes`
-**Type**: `array of volume objects`
-<br>
-**Description**:<br>
-The volumes attached to the VM. [View storage documentation]()  # TODO add link
-
-### `pcidevs`
-**Type**: `object`
-<br>
-**Description**:<br>
-The PCI devices attached to the VM. [View object definition](#pcidevs-object)
-
-### `PCIDevs Object`
-**Type**: `object description of PCI devices`
-<br>
-**Description**:<br>
-The PCI devices attached to the VM.
-
-#### `devices`
-**Type**: `object`
-<br>
-**Description**:<br>
-The PCI devices attached to the VM.
-Described as {"manufacturer:model": number of devices}
-
-#### `netdevs`
-**Type**: `array of network objects`
-<br>
-**Description**:<br>
-The network devices attached to the VM.
-
-#### `os_family`
-**Type**: `string`
-<br>
-**Description**:<br>
-The OS family of the VM.
-**Examples**:
-- `"windows"`
-- `"linux"`
-
-#### `os_flavour`
-**Type**: `string`
-<br>
-**Description**:<br>
-The OS distribution of the VM.
-**Examples**:
-- `"windows11"`
-- `"debian11"`
-
-#### `vm_name`
-**Type**: `string`
-<br>
-**Description**:<br>
-The name of the VM.
-
-#### `creation_date`
-**Type**: `string`
-<br>
-**Description**:<br>
-The date and time the VM was created.
-
-#### `network_config`
-**Type**: `object`
-<br>
-**Description**:<br>
-The network configuration of the VM. [View object definition](#network-config-object)
-
-### `Network Config Object`
-**Type**: `object description of network configuration`
-<br>
-**Description**:<br>
-The network configuration of the VM.
-
-#### `ipv4`
-**Type**: `string`
-<br>
-**Description**:<br>
-The IPv4 address of the VM.
-
-#### `ipv6`
-**Type**: `string`
-<br>
-**Description**:<br>
-The IPv6 address of the VM.
-
-#### `mac`
-**Type**: `string`
-<br>
-**Description**:<br>
-The MAC address of the VM.
-
-### `private_network_config`
-**Type**: `array of network objects`
-<br>
-**Description**:<br>
-The private network configuration of the VM. [View object definition](#network-config-object)
-
-### `mesos`
-**Type**: `object`
-<br>
-**Description**:<br>
-The Mesos details of the VM. [View object definition](#mesos-object)
-
-### `Mesos Object`
-**Type**: `object description of Mesos details`
-<br>
-**Description**:<br>
-The Mesos details of the VM.
-
-#### `provider`
-**Type**: `string`
-<br>    
-**Description**:<br>
-The provider that creates the VM.
-
-#### `price`
-**Type**: `object`
-<br>
-**Description**:<br>
-The price details of the VM. [View object definition](#price-object)
-
-### `Price Object`
-**Type**: `object description of price details`
-<br>
-**Description**:<br>
-The price details of the VM.
-
-#### `unit`
-**Type**: `string`
-<br>
-**Description**:<br>
-The currency of the price.
-
-#### `hour`
-**Type**: `float`
-<br>
-**Description**:<br>
-The hourly price of the VM.
-
-#### `month`
-**Type**: `float`
-<br>
-**Description**:<br>
-The monthly price of the VM.
-
+**Attributes**:
+- `slots`:
+  - **Type**: `integer`
+  - **Description**: The number of CPU cores.
+- `overprovision`:
+  - **Type**: `boolean`
+  - **Description**: The number of threads per core.
+- `allowSMT`:
+- **Type**: `boolean`
+  - **Description**: If SMT is enabled.
+- `arch`:
+  - **Type**: `array`
+  - **Description**: The architectures of the CPU.
+- `flags`:
+  - **Type**: `array`
+  - **Description**: The instruction sets of the CPU.
+- `ramsize`:
+  - **Type**: `integer`
+  - **Description**: The RAM size in MB.
+- `reqECC`:
+  - **Type**: `boolean`
+  - **Description**: If ECC is required.
+- `volumes`:
+  - **Type**: `array of volume objects`
+  - **Description**: The volumes attached to the VM. [View storage documentation](storage-post-create)
+- `pcidevs`:
+  - **Type**: `object`
+  - **Description**: The PCI devices attached to the VM.
+  - **Attributes**:
+    - `devices`:
+      - **Type**: `object`
+      - **Description**: The PCI devices attached to the VM. 
+      The object is described as {"manufacturer:model": number of devices}
+- `netdevs`:
+  - **Type**: `array of network objects`
+  - **Description**: The network devices attached to the VM.
+- `os_family`:
+  - **Type**: `string`
+  - **Description**: The OS family of the VM.
+  - **Examples**:
+    - `"windows"`
+    - `"linux"`
+- `os_flavour`:
+  - **Type**: `string`
+  - **Description**: The OS distribution of the VM.
+  - **Examples**:
+    - `"windows11"`
+    - `"debian11"`
+- `vm_name`:
+  - **Type**: `string`
+  - **Description**: The name of the VM.
+- `creation_date`:
+  - **Type**: `string`
+  - **Description**: The date and time the VM was created. 
+    It's formatted like `%m/%d/%Y, %H:%M:%S`.
+- `network_config`:
+  - **Type**: `object`
+  - **Description**: The network configuration of the VM.
+  - **Attributes**:
+    - `ipv4`:
+      - **Type**: `string`
+      - **Description**: The IPv4 address of the VM.
+    - `ipv6`:
+      - **Type**: `string`
+      - **Description**: The IPv6 address of the VM.
+    - `mac`:
+      - **Type**: `string`
+      - **Description**: The MAC address of the VM.
+- `private_network_config`:
+  - **Type**: `array of network objects`
+  - **Description**: The private network configuration of the VM.
+  - **Attributes**: Same as `network_config`.
+- `mesos`:
+  - **Type**: `object`
+  - **Description**: The price and provider details.
+  - **Attributes**:
+    - `provider`:
+      - **Type**: `string`
+      - **Description**: The provider that creates the VM.
+    - `price`:
+      - **Type**: `object`
+      - **Description**: The price details of the VM.
+      - **Attributes**:
+        - `unit`:
+          - **Type**: `string`
+          - **Description**: The currency of the price.
+        - `hour`:
+          - **Type**: `float`
+          - **Description**: The hourly price of the VM.
+        - `month`:
+          - **Type**: `float`
+          - **Description**: The monthly price of the VM.
