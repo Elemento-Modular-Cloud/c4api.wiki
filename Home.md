@@ -8,4 +8,4 @@
 
 ## Create a New Wiki Entry
 To create a new wiki entry, refer to:
-- [[Create a New Wiki Entry|.endpoint-example]]
+- [[Create a New Wiki Entry|endpoint-example]]
