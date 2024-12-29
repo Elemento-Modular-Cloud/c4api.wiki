@@ -13,7 +13,7 @@
     - [[POST /s3/create|s3-post-create]]
     - [[GET /s3/info|s3-get-info]]
     - [[GET /s3/running|s3-get-running]]
-    - [[DELETE /s3/delete|s3-delete-delete]
+    - [[DELETE /s3/delete|s3-delete-delete]]
   - [[Kubernetes (KAAS)|kaas-docs]]
     - [[POST /kaas/create|kaas-post-create]]
     - [[GET /kaas/info|kaas-get-info]]
