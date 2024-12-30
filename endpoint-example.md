@@ -16,7 +16,10 @@ If present put example structure, otherwise `*no body*`
 {
   "teapot": true,
   "status": 418,
-  "error": "Ain't gonna brew no coffee"
+  "error": {
+    "message": "Ain't gonna brew no coffee",
+    "stacktrace": "..."
+  }
 }
 ```
 ### Body Attributes
@@ -29,7 +32,29 @@ A brief description of the attribute.
 **Examples**:
 - `true`
 - `false`
-...
+#### `status`
+**Type**: `integer`
+<br>
+**Description**:<br>
+A brief description of the attribute.
+<br>
+**Examples**:
+- `200`
+- `418`
+#### `error`
+**Type**: `object`
+<br>
+**Description**:<br>
+A brief description of the attribute.
+<br>
+**Attributes**:
+- `message`:
+  - **Type**: `string`
+  - **Description**: A brief description of the attribute.
+- `stacktrace`:
+  - **Type**: `string`
+  - **Description**: A brief description of the attribute.
+
 
 
 ## Response

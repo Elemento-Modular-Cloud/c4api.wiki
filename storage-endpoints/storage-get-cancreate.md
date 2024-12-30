@@ -51,6 +51,12 @@ Whether the volume can be created.
 The price of the volume.
 <br>
 **Attributes**:
-- `unit`: The currency unit.
-- `hourly`: The hourly price.
-- `monthly`: The monthly price.
+- `unit`:
+  - **Type**: `string`
+  - **Description**: The currency unit.
+- `hourly`:
+  - **Type**: `number`
+  - **Description**: The hourly price.
+- `monthly`:
+  - **Type**: `number`
+  - **Description**: The monthly price.
