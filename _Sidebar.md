@@ -12,6 +12,7 @@
   - [[POST /info|storage-post-info]]
   - [[POST /accessible|storage-post-accessible]]
   - [[POST /destroy|storage-post-destroy]]
+  - [[GET /cancreate|storage-get-cancreate]]
 - [[Paas Endpoints|paas-services]]
   - [[S3|s3-docs]]
     - [[POST /s3/create|s3-post-create]]
