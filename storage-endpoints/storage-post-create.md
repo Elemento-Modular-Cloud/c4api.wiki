@@ -71,7 +71,14 @@ Brief description.
 |--------------|------------------|
 | content-type | application/json |
 
+**NOTE**: The `async` header is optional. If set to `true`,
+the request will be processed asynchronously and the response will contain a `poolingURL`
+with the URL to check the status of the request.
+If set to `false`, the request will be processed synchronously and the response will contain the result of the request.
+
 ### Body
+
+### Synchronous Response
 ```json
 {
   "creatorID": "ffffffff-ffff-ffff-ffff-ffffffffffff",
@@ -91,3 +98,24 @@ The response is the same as the [request](#body-attributes) with the addition of
 <br>
 **Description**:<br>
 The uuid4 that identifies the volume.
+
+### Async Response 
+```json
+{
+  "vid": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+  "poolingURL": "https://<meson_ip>:7772/api/v1.0/running/<vid>"
+}
+```
+### Body Attributes
+#### `vm_uid`
+**Type**: `string`
+<br>
+**Description**:<br>
+The unique identifier of the volume on the cloud provider.
+<br>
+
+#### `poolingURL`
+**Type**: `string`
+<br>
+**Description**:<br>
+The URL to check the status of the request.

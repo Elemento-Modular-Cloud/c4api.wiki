@@ -23,7 +23,7 @@ Brief description.
 ```json
 {
   "address":"http://IPADD:7777",
-  "cancreate":true
+  "cancreate": true,
   "price":{
     "unit": "EUR",
     "hourly": 0.01,
