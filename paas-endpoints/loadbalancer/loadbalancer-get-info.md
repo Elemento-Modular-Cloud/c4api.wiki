@@ -1,5 +1,5 @@
 # *GET* `/api/v1.0/loadbalancer/info`
-Retrieve an load balancer bucket by its id.
+Retrieve a load balancer bucket by its id.
 
 ## Request
 
