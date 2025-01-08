@@ -103,7 +103,7 @@ The unique identifier of the client.
 }
 ```
 ### Body Attributes
-#### `vm_uid`
+#### `service_id`
 **Type**: `string`
 <br>
 **Description**:<br>

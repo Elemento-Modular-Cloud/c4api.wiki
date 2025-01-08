@@ -31,13 +31,16 @@ A list of all S3 instances of the given client.
 
 ### Body
 ```json
-{
-  "id": "ffffffff-ffff-ffff-ffff-ffffffffffff",
-  "name": "s3test",
-  "region": "eu-central-2",
-  "size": 1,
-  "client_uid": "ffffffff-ffff-ffff-ffff-ffffffffffff"
-}
+[
+  {
+    "id": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "name": "s3test",
+    "region": "eu-central-2",
+    "size": 1,
+    "client_uid": "ffffffff-ffff-ffff-ffff-ffffffffffff"
+  },
+  ...
+]
 ```
 ### Body Attributes
 #### `id`
