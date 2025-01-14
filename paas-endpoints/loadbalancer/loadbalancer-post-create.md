@@ -1,4 +1,4 @@
-# *POST* `/api/v1.0/ladbalancer/create`
+# *POST* `/api/v1.0/loadbalancer/create`
 Creates a new load balancer on the cloud provider.
 
 ## Request

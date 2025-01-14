@@ -1,4 +1,4 @@
-# *DELETE* `/api/v1.0/s3/delete`
+# *DELETE* `/api/v1.0/loadbalancer/delete`
 Delete an load balancer by its id.
 
 ## Request
