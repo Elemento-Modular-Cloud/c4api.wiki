@@ -1,5 +1,5 @@
 # *DELETE* `/api/v1.0/kaas/delete`
-Delete an kaas bucket by its id whether empty or not.
+Delete a kaas by its id.
 
 ## Request
 

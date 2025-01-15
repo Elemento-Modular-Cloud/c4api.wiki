@@ -1,5 +1,5 @@
 # *GET* `/api/v1.0/kaas/info`
-Retrieve a kubernetes cluster bucket by its id.
+Retrieve a kubernetes cluster by its id.
 
 ## Request
 

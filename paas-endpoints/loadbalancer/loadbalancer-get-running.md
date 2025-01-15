@@ -56,7 +56,7 @@ An uuid4 that identifies the load balancer.
 **Type**: `string`
 <br>
 **Description**:<br>
-The name of the bucket.
+The name of the load balancer.
 <br>
 #### `dhcp`
 **Type**: `boolean`
