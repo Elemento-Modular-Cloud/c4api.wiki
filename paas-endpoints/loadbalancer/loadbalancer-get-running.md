@@ -31,17 +31,19 @@ A list of all load balancer instances of the given client.
 
 ### Body
 ```json
-[
-  {
-    "id": "ffffffff-ffff-ffff-ffff-ffffffffffff",
-    "name": "new-loadbalancer",
-    "dhcp": false,
-    "ip": "87.54.33.6",
-    "balanced_machines": ["ffffffff-ffff-ffff-ffff-ffffffffffff", "ffffffff-ffff-ffff-ffff-ffffffffffff",...],
-    "client_uid": "ffffffff-ffff-ffff-ffff-ffffffffffff"
-  },
-  ...
-]
+{
+  "loadbalancer": [
+    {
+      "id": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+      "name": "new-loadbalancer",
+      "dhcp": false,
+      "ip": "87.54.33.6",
+      "balanced_machines": ["ffffffff-ffff-ffff-ffff-ffffffffffff", "ffffffff-ffff-ffff-ffff-ffffffffffff",...],
+      "client_uid": "ffffffff-ffff-ffff-ffff-ffffffffffff"
+    },
+    ...
+  ]
+}
 ```
 ### Body Attributes
 #### `id`

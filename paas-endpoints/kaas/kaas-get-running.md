@@ -30,4 +30,14 @@ A list of all Kubernetes clusters of the given client.
 | content-type | application/json |
 
 ### Body
+```json
+{
+  "kaas": [
+    {
+      The create response object
+    },
+    ...
+  ]
+}
+```
 Same as the [[create endpoint response|kaas-post-create]].
