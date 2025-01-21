@@ -5,6 +5,7 @@
 - [[Kubernetes KAAS|kaas-docs]]
 - [[Load Balancer|loadbalancer-docs]]
 - [[Elastic IP|elasticip-docs]]
+- [[Database as a service|dbaas-docs]]
 
 ## Paas structure
 The Platform as a Service (PaaS) services are provided by Meson to the clients.
