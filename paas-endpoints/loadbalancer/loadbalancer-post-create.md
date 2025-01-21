@@ -41,7 +41,7 @@ The request object.
 **Attributes**:
 - `name`:
   - **Type**: `string`
-  - **Description**: The name of the bucket.
+  - **Description**: The name of the load balancer.
 - `dhcp`:
   - **Type**: `boolean`
   - **Description**: If the load balancer assigns ip addresses via dhcp.

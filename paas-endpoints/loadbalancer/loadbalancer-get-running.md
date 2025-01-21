@@ -1,5 +1,5 @@
 # *GET* `/api/v1.0/loadbalancer/running`
-Retrieve all running loadbalancer instances of a given client.
+Retrieve all running load balancer instances of a given client.
 
 ## Request
 
