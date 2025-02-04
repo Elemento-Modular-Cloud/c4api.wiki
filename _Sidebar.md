@@ -41,3 +41,8 @@
     - [[DELETE /dbaas/delete|dbaas-delete-delete]]
 - [[Saas Endpoints|saas-services]]
   - [[Generic SAAS|saas-generic-docs]]
+  - [[Jupyter Notebook|jupyter-docs]]
+    - [[POST /jupyter/create|jupyter-post-create]]
+    - [[GET /jupyter/info|jupyter-get-info]]
+    - [[GET /jupyter/running|jupyter-get-running]]
+    - [[DELETE /jupyter/delete|jupyter-delete-delete]]
